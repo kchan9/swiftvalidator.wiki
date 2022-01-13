@@ -1,0 +1,3 @@
+
+Source Control: [https://github.com/minervagsp?tab=repositories](Git repository)
+Aws: [https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Feu-west-2.console.aws.amazon.com%2Felasticbeanstalk%2Fhome%3Famp%253BenvironmentId%3De-kfvw5jjpmj%26region%3Deu-west-2%2523%252Fenvironment%252Fdashboard%253FapplicationName%253Dfintech%26state%3DhashArgs%2523%26isauthcode%3Dtrue&client_id=arn%3Aaws%3Aiam%3A%3A015428540659%3Auser%2Felasticbeanstalk&forceMobileApp=0&code_challenge=Q4MUVbNX228kenuE-Zn1C2oyEUdoEyIETlgdEf_t-ok&code_challenge_method=SHA-256](Aws environments)
